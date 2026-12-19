@@ -5,9 +5,9 @@
   "main": "dist/src/index.js",
   "private": true,
   "scripts": {
-    "build": "node initiate && tsc -p tsconfig.json",
-    "start": "node initiate && node dist/src/index.js",
-    "dev": "node initiate && ts-node src/index.ts",
+    "build": "node initiate && node initiate && tsc -p tsconfig.json",
+    "start": "node initiate && node initiate && node dist/src/index.js",
+    "dev": "node initiate && node initiate && ts-node src/index.ts",
     "lint": "tsc -p tsconfig.json --noEmit",
     "test": "jest"
   },
